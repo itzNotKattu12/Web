@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d2b">
 <title>itzNotKattu12 Texture Pack</title>
 
 <style>
@@ -13,49 +14,74 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: linear-gradient(135deg,#080817,#171044,#061c2c);
+  font-family: "Courier New", monospace;
+  background-color: #120b20;
+  background-image:
+    linear-gradient(45deg, #1d1230 25%, transparent 25%),
+    linear-gradient(-45deg, #1d1230 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1d1230 75%),
+    linear-gradient(-45deg, transparent 75%, #1d1230 75%);
+  background-size: 32px 32px;
+  background-position: 0 0, 0 16px, 16px -16px, -16px 0;
   color: white;
   text-align: center;
 }
 
 header {
-  padding: 25px;
-  background: #111126;
-  box-shadow: 0 0 20px #00eaff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  background: #1a102a;
+  border-bottom: 4px solid #8b5cf6;
+  box-shadow: 0 6px 0 #090611;
 }
 
 header h2 {
-  color: #00eaff;
-  font-size: 28px;
+  color: #d7bcff;
+  font-size: 24px;
+  text-shadow: 3px 3px 0 #512a8a;
+}
+
+.logo {
+  width: 68px;
+  height: 68px;
+  object-fit: cover;
+  border: 4px solid #b78aff;
+  box-shadow: 4px 4px 0 #090611;
 }
 
 .hero {
-  padding: 80px 15px;
-}
-
-.hero h1 {
-  font-size: 42px;
-  color: #00eaff;
-  text-shadow: 0 0 15px #00eaff;
+  max-width: 760px;
+  margin: 52px auto 28px;
+  padding: 35px 20px;
+  background: #211533;
+  border: 3px solid #8b5cf6;
+  box-shadow: 8px 8px 0 #090611;
 }
 
 .hero p {
-  margin-top: 20px;
-  color: #ddd;
+  color: #e4d7f7;
   font-size: 17px;
 }
 
 .download {
   display: inline-block;
-  margin-top: 30px;
-  padding: 15px 30px;
-  background: linear-gradient(90deg,#00eaff,#8b5cf6);
-  color: black;
+  margin-top: 25px;
+  padding: 16px 25px;
+  background: #8b5cf6;
+  color: white;
   font-weight: bold;
   text-decoration: none;
-  border-radius: 30px;
-  box-shadow: 0 0 20px #00eaff;
+  border: 3px solid #d7bcff;
+  box-shadow: 5px 5px 0 #090611;
+}
+
+.download:hover {
+  background: #a77bff;
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #090611;
 }
 
 section {
@@ -63,9 +89,10 @@ section {
 }
 
 h2 {
-  font-size: 32px;
-  color: #00eaff;
+  font-size: 25px;
+  color: #c8a4ff;
   margin-bottom: 25px;
+  text-shadow: 2px 2px 0 #512a8a;
 }
 
 .steps {
@@ -74,17 +101,16 @@ h2 {
 }
 
 .step {
-  background: #17172e;
+  background: #211533;
   padding: 20px;
   margin: 15px 0;
-  border-radius: 15px;
-  border: 1px solid #00eaff;
+  border: 2px solid #8154c9;
   text-align: left;
-  box-shadow: 0 0 10px #00eaff44;
+  box-shadow: 4px 4px 0 #090611;
 }
 
 .step h3 {
-  color: #00eaff;
+  color: #c8a4ff;
   margin-bottom: 10px;
 }
 
@@ -94,32 +120,44 @@ h2 {
 }
 
 .youtube {
-  background: #17172e;
-  margin: 30px 15px;
+  background: #211533;
+  max-width: 760px;
+  margin: 30px auto;
   padding: 40px 15px;
-  border-radius: 20px;
-  border: 1px solid #ff1744;
+  border: 2px solid #8154c9;
+  box-shadow: 6px 6px 0 #090611;
 }
 
 .youtube h2 {
-  color: #ff1744;
+  color: #c8a4ff;
 }
 
 .ytbtn {
   display: inline-block;
-  background: #ff1744;
+  background: #6f35b5;
   color: white;
   padding: 15px 25px;
-  border-radius: 30px;
+  border: 2px solid #d7bcff;
   text-decoration: none;
   font-weight: bold;
   margin-top: 20px;
 }
 
 footer {
-  background: #090914;
+  background: #1a102a;
   padding: 25px;
   color: #aaa;
+  border-top: 3px solid #8b5cf6;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    margin: 32px 14px 20px;
+  }
+
+  .youtube {
+    margin: 24px 14px;
+  }
 }
 </style>
 </head>
@@ -127,15 +165,15 @@ footer {
 <body>
 
 <header>
+  <img class="logo" src="assets/logo.png" alt="itzNotKattu12 logo">
   <h2>itzNotKattu12</h2>
 </header>
 
 <div class="hero">
-  <h1>WELCOME TO MY WEBSITE</h1>
-  <p>Welcome to itzNotKattu12 Texture Pack Website!</p>
+  <p>Minecraft Texture Pack</p>
 
   <a class="download"
-     href="itzNotKattu12_Texture_Pack.zip"
+     href="itzNotKattu12_Texture_Pack_Latest.zip"
      download>
      DOWNLOAD TEXTURE PACK
   </a>
